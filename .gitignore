@@ -1,0 +1,8 @@
+cmake-build-*/
+.idea/
+*.user
+*.swp
+*.swo
+*.o
+*.log
+interpreter.log
